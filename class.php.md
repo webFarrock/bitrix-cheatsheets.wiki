@@ -1,6 +1,7 @@
 ```php
 
 <?
+CBitrixComponent::includeComponentClass("YYY");
 class CXXX extends CBitrixComponent
 {
 
