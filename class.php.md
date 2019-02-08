@@ -19,9 +19,11 @@ class CXXX extends CBitrixComponent
 			}
 
 			// $this->EndResultCache(); // если не нужен html кеш - json return
+                        // иначе подключаем шаблон
+                        $this->IncludeComponentTemplate();
 		}
 
-		$this->IncludeComponentTemplate();
+		
 
 		//return json_encode($this->arResult['ITEMS']);
 
